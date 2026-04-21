@@ -1,0 +1,378 @@
+body {
+  margin: 0;
+  font-family: "Yu Mincho", serif;
+  background: #fffaf5;
+  color: chocolate;
+  letter-spacing: 0.05em;
+}
+
+/* ヘッダー */
+.header {
+  position: relative;
+  background: #1f2f3f;
+  color: chocolate;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #f6b26b;
+  margin: 0;
+}
+
+.logo-img {
+  width: 60px;
+  height: auto;
+}
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #f6b26b;
+}
+
+/* ナビ */
+.nav {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #f6b26b;
+}
+
+/* スライダー */
+.hero {
+  position: relative;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.slide.active {
+  display: block;
+}
+
+/* ボタン */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+html {
+  scroll-behavior: smooth;
+}
+.pagetop {
+  height: 50px;
+  width: 50px;
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  background: #fff;
+  border: solid 2px #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.pagetop__arrow {
+  height: 10px;
+  width: 10px;
+  border-top: 3px solid #1e2d55;
+  border-right: 3px solid #1e2d55;
+  transform: translateY(20%) rotate(-45deg);
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+.prev:hover,
+.next:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* キャッチ */
+.catch {
+  font-size: 2.5rem;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.sub {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* 共通 */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* BOOK */
+.book-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.book-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.book-card {
+  transition: 0.3s;
+}
+.book-card:hover {
+  transform: translateY(-15px);
+}
+
+/* 動画セクション */
+.movie {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fffaf5;
+}
+
+.movie-text {
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: #8a6f63;
+}
+
+/* 動画 */
+.movie-video {
+  width: 80%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  width: 220px;
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  transition: 0.3s;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card :hover {
+  transform: translateY(-12px);
+  scale: (1.06);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0, 25);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.desc {
+  font-size: 0.8rem;
+  color: #8a6f63;
+}
+
+.news {
+  text-align: center;
+}
+
+/* フォーム */
+input,
+textarea {
+  width: 80%;
+  max-width: 400px;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+button {
+  background: #f6b26b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+button:hover {
+  background: #e89a4d;
+}
+
+/* アクセス */
+.access-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.access-text {
+  width: 40%;
+}
+
+.access-map {
+  width: 40%;
+}
+
+.access-map iframe {
+  width: 100%;
+  max-width: 300px;
+  border: none;
+}
+
+.info {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #8a6f63;
+}
+
+.info p {
+  margin: 5px 0;
+}
+
+/* フッター */
+.footer {
+  text-align: center;
+  background: #1f2f3f;
+  color: white;
+  padding: 10px;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #1f2f3f;
+  color: white;
+  margin-top: 40px;
+}
+
+/* スマホ */
+@media (max-width: 768px) {
+  .menu,
+  .book-list,
+  .access-container {
+    flex-direction: column;
+  }
+
+  .access-text,
+  .access-map {
+    width: 100%;
+  }
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2列 */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  background: #fff;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+/* スマホ対応 */
+@media (max-width: 768px) {
+  /* ナビを下に */
+  .nav {
+    position: static;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  /* ロゴ中央 */
+  .logo {
+    flex-direction: column;
+  }
+
+  /* キャッチコピー小さく */
+  .catch {
+    font-size: 1.2rem;
+    padding: 0 10px;
+  }
+
+  /* メニュー縦並び */
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* 本も縦 */
+  .book-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* アクセスも縦 */
+  .access-container {
+    flex-direction: column;
+  }
+
+  .access-text,
+  .access-map {
+    width: 100%;
+  }
+
+  /* 動画も調整 */
+  .movie-video {
+    width: 95%;
+  }
+}

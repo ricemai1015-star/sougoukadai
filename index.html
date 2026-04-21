@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ファビコン -->
+    <link rel="icon" type="image/png" href="image/bookcafeのファビコン.png" />
+
+    <title>Moon Cafe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="logo">
+        <img src="image/カフェのロゴ.png" class="logo-img" />
+        Moon Cafe
+      </h1>
+
+      <nav>
+        <ul class="nav">
+          <li><a href="book.html">BOOK</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#news">NEWS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <li><a href="#Access">ACCESS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- スライダー -->
+    <section class="hero">
+      <div class="slider">
+        <img class="slide active" src="image/本棚.jpg" />
+        <img class="slide" src="image/カフェテリアスライド.jpg" />
+        <img class="slide" src="image/コーヒー.jpg" />
+
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+
+      <h2 class="catch">
+        今夜は、どんな物語と出会いますか？<br />
+       
+      </h2>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+      <h2>ABOUT</h2>
+      <p>
+        本に囲まれた静かな空間で心ほどけるひととき。<br />
+        コーヒーと共に物語の世界へ
+      </p>
+    </section>
+
+    <a class="pagetop" href="#"><div class="pagetop__arrow"></div></a>
+
+    
+    <!-- BOOK -->
+    <section id="book" class="book">
+      <h2>今月のおすすめ本</h2>
+
+      <div class="book-list">
+        <div class="book-card card">
+          <img src="image/本３.jpg" />
+          <p>今週のおすすめ</p>
+        </div>
+
+        <div class="book-card card">
+          <img src="image/本ハート２.jpg" />
+          <p>心が温まる一冊</p>
+        </div>
+
+        <div class="book-card card">
+          <img src="image/本夜.jpg" />
+          <p>夜に読みたい一冊</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu-section">
+      <h2>MENU</h2>
+
+      <div class="menu">
+        <div class="card">
+          <img src="image/コーヒー.jpg" />
+          <h3>Coffee</h3>
+          <p>￥560〜</p>
+          <p class="desc">ブラック・カフェラテ・カプチーノ</p>
+        </div>
+
+        <div class="card">
+          <img src="image/サンドイッチ.jpg" />
+          <h3>Sandwich</h3>
+          <p>￥800〜</p>
+          <p class="desc">BLT・アボカド・チキン</p>
+        </div>
+
+        <div class="card">
+          <img src="image/デザート.jpg" />
+          <h3>Dessert</h3>
+          <p>￥600〜</p>
+          <p class="desc">ドーナツ・チョコケーキ・クッキー</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="news">
+      <h2>NEWS</h2>
+      <p>2026.04.15 春の読書フェア開催中です。</p>
+      <p>2026.04.01 新しい書籍が入荷しました。</p>
+      <p>2026.03.20 季節限定スイーツが登場しました。</p>
+    
+    </section>
+
+    <section class="movie">
+      <h2>MOVIE</h2>
+
+      <p class="movie-text">「今夜は、どんな物語に出会いますか？」</p>
+
+      <video controls class="movie-video">
+        <source src="image/シーケンス 01.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>CONTACT</h2>
+
+      <form>
+        <input type="text" placeholder="お名前" /><br />
+        <input type="email" placeholder="メールアドレス" /><br />
+        <textarea placeholder="お問い合わせ内容"></textarea><br />
+        <button type="submit">送信</button>
+      </form>
+    </section>
+
+    <!-- ACCESS -->
+    <section class="access">
+      <h2>ACCESS</h2>
+
+      <div class="access-container">
+        <div class="access-text">
+          <p>〒123-4567</p>
+          <p>東京都武蔵野市○○1-2-3</p>
+          <p>tel:03-0000-1111</p>
+            <br>営業：金・土・日・祝　17:00～24:00
+            <br />
+            ※月～木　不定休
+          </p>
+          <div class="info-grid">
+
+  <div class="info-item">
+    <span class="icon_wifi"></span>
+    <p>クレジットカード対応</p>
+    <p> &#x1F4B3;</p>
+  </div>
+
+  <div class="info-item">
+    <span class="icon"></span>
+    <p>禁煙</p>
+    <p>&#x1f6ad;</p>
+    
+  </div>
+
+  <div class="info-item">
+    <span class="icon"></span>
+    <p>電源あり</p>
+    <p>&#x1F50C;</p>
+  </div>
+
+  <div class="info-item">
+    <span class="icon"></span>
+    <p>WiFiあり</p>
+    <p>&#x1f4f6; </p>
+  </div>
+
+</div>
+          <p>Moon Cafe</p>
+        </div>
+
+        <div class="location-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25922.559730433408!2d139.56129115709464!3d35.69374304529158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ee49e2b6a837%3A0x556f7f00bc5a2345!2z5LqV44Gu6aCt5YWs5ZySIOmHjuWkluOCueODhuODvOOCuA!5e0!3m2!1sja!2sjp!4v1774934475029!5m2!1sja!2sjp"
+            width="720"
+            height="320"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© Moon Cafe</p>
+    </footer>
+
+    <!-- JS -->
+    <script>
+      let index = 0;
+      const slides = document.querySelectorAll(".slide");
+
+      function showSlide(n) {
+        slides.forEach((slide) => slide.classList.remove("active"));
+        slides[n].classList.add("active");
+      }
+
+      document.querySelector(".next").onclick = () => {
+        index++;
+        if (index >= slides.length) index = 0;
+        showSlide(index);
+      };
+
+      document.querySelector(".prev").onclick = () => {
+        index--;
+        if (index < 0) index = slides.length - 1;
+        showSlide(index);
+      };
+    </script>
+  </body>
+</html>

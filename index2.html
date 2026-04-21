@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoonCafe</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="logo">Moon Cafe</h1>
+      <nav>
+        <ul class="main-nav">
+          <li><a href="#book">BOOK</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#news">NEWS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--スライダー-->
+    <section class="hero">
+      <div class="slider">
+        <img class="slide active" src="image/本棚.jpg" />
+        <img class="slide" src="image/店内スライド.jpg" />
+        <img class="slide" src="image/コーヒー.jpg" />
+
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+
+      <h2 class="catch">
+        本と過ごす、やさしい時間<br />
+        <span class="sub">〜ページをめくるたび、心ほどける〜</span>
+      </h2>
+    </section>
+   <section class="hero">
+      <div class="slider">
+        <img
+          class="slide active"
+          src="https://images.unsplash.com/photo-1512820790803-83ca734da794"
+        />
+        <img
+          class="slide"
+          src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+        />
+        <img
+          class="slide"
+          src="https://images.unsplash.com/photo-1554118811-1e0d58224f24"
+        />
+
+      <h2 class="catch">
+        本と過ごす、やさしい時間<br />
+        <span class="sub">〜ページをめくるたび、心ほどける〜</span>
+      </h2>
+    </section>
+    <!--js-->
+    <script>
+      let index = 0;
+      const slides = document.querySelectorAll(".slide");
+
+      function showSlide(n) {
+        slides.forEach((slide) => slide.classList.remove ("active"));
+        slides[n].classList.add("active");
+       }
+
+       document.querySelector(".next").onclick = () => {
+        index++;
+        if (index >= slides.length) index = 0;
+        showSlide(index);
+      };
+
+       document.querySelector(".prev").onclick = () => {
+        index--;
+        if (index < 0) index = slides.length - 1;
+        showSlide(index);
+       };
+        
+
+
+    </script>
+  </body>
+</html>
